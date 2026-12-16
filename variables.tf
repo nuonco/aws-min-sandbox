@@ -79,6 +79,12 @@ variable "region" {
   description = "The region to launch the cluster in."
 }
 
+variable "workload_boundary_arn" {
+  type        = string
+  description = "ARN of the permissions boundary to set on every IAM role this sandbox creates. Empty means no boundary. This sandbox creates no IAM roles."
+  default     = ""
+}
+
 variable "public_root_domain" {
   type        = string
   description = "The public root domain."
